@@ -8,48 +8,48 @@
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
     font-family: Calibri, Arial, sans-serif;
-    font-weight: bold;
-    color: #fff;
+    font-weight: normal;
+    color: #2b0000;
     min-height: 100vh;
-    padding: 48px 20px;
+    padding: 40px 20px 80px;
     text-align: center;
-    background: linear-gradient(180deg, #a31a1a 0%, #7f0000 35%, #4c0000 75%, #2b0000 100%) fixed;
+    background: linear-gradient(180deg, #fff 65%, #f4d6d6 85%, #c96b6b 100%);
   }
-  main { max-width: 420px; margin: 0 auto; }
-
-  /* Blank profile picture: upload profile.jpg to fill it */
+  main { max-width: 320px; margin: 0 auto; }
   .avatar {
-    width: 140px;
-    height: 140px;
+    width: 100px; height: 100px;
     margin: 0 auto;
     border-radius: 50%;
-    border: 4px solid #fff;
-    background: #f2e1e1;
+    background: #7f0000;
     overflow: hidden;
   }
   .avatar img { display: block; width: 100%; height: 100%; object-fit: cover; }
-
-  h1 { font-size: 3rem; margin-top: 16px; letter-spacing: 1px; }
+  h1 { font-size: 2rem; font-weight: normal; margin-top: 12px; color: #7f0000; }
   .bio {
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: Georgia, serif;
     font-style: italic;
+    font-size: 1.05rem;
+    margin-top: 4px;
+  }
+  h2 {
+    font-size: 0.9rem;
     font-weight: normal;
-    font-size: 1.0rem;
-    color: #ffdede;
-    margin: 6px 0 32px;
+    color: #7f0000;
+    margin: 24px 0 8px;
   }
   a {
     display: block;
-    padding: 15px;
-    margin-bottom: 14px;
-    border-radius: 12px;
-    border: 1px solid rgba(255,255,255,0.45);
-    background: var(--brand);
-    color: var(--ink, #fff);
-    font-size: 1.25rem;
+    width: 220px;
+    margin: 0 auto 8px;
+    padding: 8px;
+    border-radius: 20px;
+    border: 1px solid var(--brand);
+    background: #fff;
+    color: #222;
+    font-size: 0.95rem;
     text-decoration: none;
   }
-  a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  a:hover, a:focus-visible { background: #f8ecec; }
 </style>
 </head>
 <body>
@@ -58,15 +58,12 @@
     <img src="profile.jpg" alt="Chan" onerror="this.remove()">
   </div>
   <h1>Chan</h1>
-  <p class="bio">“I Think Therefore I don't know”</p>
-
-  <!-- Replace "yourname" and the WhatsApp number -->
+  <p class="bio">“Documenting everyday life”</p>
   <a style="--brand:#0866ff" href="https://www.facebook.com/iamchristiangomezzzzzz">Facebook</a>
   <a style="--brand:linear-gradient(45deg,#c65a00,#d6246e,#7b2fbf)" href="https://www.instagram.com/iamchristiangomez">Instagram</a>
   <a style="--brand:#000000" href="https://www.tiktok.com/@iamchristiangomezz">TikTok</a>
   <a style="--brand:#ff0000" href="https://www.youtube.com/@iamchristiangomez">YouTube</a>
   <a style="--brand:#0a66c2" href="https://www.linkedin.com/in/iamchristiangomez/">LinkedIn</a>
-  <a style="--brand:#25d366; --ink:#06301a" href="https://wa.me/639678146256">WhatsApp</a>
   <a style="--brand:#ffffff; --ink:#000000" href="https://www.threads.com/@iamchristiangomez">Threads</a>
   <a style="--brand:#ff6719" href="https://substack.com/@iamchristiangomez">Substack</a>
   <a style="--brand:#ff424d" href="https://www.patreon.com/cw/iamchristiangomez">Patreon</a>
