@@ -3,77 +3,44 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chan | Links</title>
+<title>My Links</title>
+<meta name="description" content="i think therefore i don't know">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&display=swap" rel="stylesheet">
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: Calibri, Arial, sans-serif;
-    font-weight: normal;
-    color: #2b0000;
-    min-height: 100vh;
-    padding: 40px 20px 80px;
-    text-align: center;
-    background: linear-gradient(180deg, #fff 65%, #f4d6d6 85%, #c96b6b 100%);
-  }
-  main { max-width: 320px; margin: 0 auto; }
-  .avatar {
-    width: 100px; height: 100px;
-    margin: 0 auto;
-    border-radius: 50%;
-    background: #7f0000;
-    overflow: hidden;
-  }
-  .avatar img { display: block; width: 100%; height: 100%; object-fit: cover; }
-  h1 { font-size: 2rem; font-weight: normal; margin-top: 12px; color: #7f0000; }
-  .bio {
-    font-family: Georgia, serif;
-    font-style: italic;
-    font-size: 1.05rem;
-    margin-top: 4px;
-  }
-  h2 {
-    font-size: 0.9rem;
-    font-weight: normal;
-    color: #7f0000;
-    margin: 24px 0 8px;
-  }
-  a {
-    display: block;
-    width: 220px;
-    margin: 0 auto 8px;
-    padding: 8px;
-    border-radius: 20px;
-    border: 1px solid var(--brand);
-    background: #fff;
-    color: #222;
-    font-size: 0.95rem;
-    text-decoration: none;
-  }
-  a:hover, a:focus-visible { background: #f8ecec; }
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Bricolage Grotesque',system-ui,sans-serif;color:#fff;min-height:100vh;text-align:center;padding:40px 20px;
+  background:linear-gradient(130deg,#4a0010,#800000,#d7143a,#ff4d2e,#6d0f3a);background-size:400% 400%;animation:shift 14s ease infinite}
+@keyframes shift{0%,100%{background-position:0 50%}50%{background-position:100% 50%}}
+main{max-width:420px;margin:auto}
+.avatar{width:150px;height:150px;border-radius:50%;border:4px solid #fff;box-shadow:0 0 30px #ff6a4d}
+h1{font-size:1.9rem;font-weight:800;margin-top:16px}
+.bio{margin:8px 0 28px;font-size:1.1rem;text-shadow:0 1px 4px #0008}
+a{display:block;padding:16px;margin-bottom:14px;border-radius:16px;border:2px solid #fff;color:#fff;background:var(--c);
+  font-size:1.05rem;font-weight:800;text-decoration:none;position:relative;overflow:hidden;box-shadow:0 6px 0 #0005;
+  animation:bob 3s ease-in-out infinite;transition:scale .2s}
+a:nth-of-type(even){animation-delay:-1.5s}
+a::after{content:"";position:absolute;top:0;bottom:0;width:40px;left:-60px;background:#fff6;transform:skewX(-20deg);animation:shine 4s infinite}
+a:hover,a:focus-visible{scale:1.05;outline:3px solid #ffd2c8;outline-offset:3px}
+@keyframes bob{50%{translate:0 -5px}}
+@keyframes shine{60%,100%{left:120%}}
+@media (prefers-reduced-motion:reduce){body,a,a::after{animation:none}}
 </style>
 </head>
 <body>
 <main>
-  <div class="avatar">
-    <img src="profile.jpg" alt="Chan" onerror="this.remove()">
-  </div>
-  <h1>Chan</h1>
-  <p class="bio">“I Think Therefore I am”</p>
+  <img class="avatar" src="profile.svg" alt="Animated ant walking">
+  <h1>Your Name</h1>
+  <p class="bio">i think therefore i don't know</p>
 
-  <h2>Meta</h2>
-  <a style="--brand:#0866ff" href="https://www.facebook.com/yourname">Facebook</a>
-  <a style="--brand:#d6246e" href="https://www.instagram.com/yourname">Instagram</a>
-  <a style="--brand:#25d366" href="https://wa.me/639000000000">WhatsApp</a>
-  <a style="--brand:#000" href="https://www.threads.com/@yourname">Threads</a>
-
-  <h2>Google</h2>
-  <a style="--brand:#ff0000" href="https://www.youtube.com/@yourname">YouTube</a>
-
-  <h2>Independent and others</h2>
-  <a style="--brand:#000" href="https://www.tiktok.com/@yourname">TikTok</a>
-  <a style="--brand:#0a66c2" href="https://www.linkedin.com/in/yourname">LinkedIn</a>
-  <a style="--brand:#ff6719" href="https://yourname.substack.com">Substack</a>
-  <a style="--brand:#ff424d" href="https://www.patreon.com/yourname">Patreon</a>
+  <!-- Change "yourname" to your own. Delete buttons you don't need. -->
+  <a style="--c:#0866ff" href="https://www.facebook.com/yourname">Facebook</a>
+  <a style="--c:linear-gradient(45deg,#c65a00,#d6246e,#7b2fbf)" href="https://www.instagram.com/yourname">Instagram</a>
+  <a style="--c:linear-gradient(90deg,#000 60%,#fe2c55)" href="https://www.tiktok.com/@yourname">TikTok</a>
+  <a style="--c:#e60000" href="https://www.youtube.com/@yourname">YouTube</a>
+  <a style="--c:#000" href="https://x.com/yourname">X</a>
+  <a style="--c:#0a66c2" href="https://www.linkedin.com/in/yourname">LinkedIn</a>
+  <a style="--c:#128c4a" href="https://wa.me/639000000000">WhatsApp</a>
+  <a style="--c:#24292f" href="https://github.com/yourname">GitHub</a>
 </main>
 </body>
 </html>
